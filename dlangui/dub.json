@@ -1,0 +1,11 @@
+{
+  "name": "windows-todo-dlangui",
+  "description": "Windows Todo app built with D and DlangUI",
+  "authors": ["ONS"],
+  "license": "MIT",
+  "targetType": "executable",
+  "dependencies": {
+    "dlangui": "~>0.10.8"
+  },
+  "sourcePaths": ["source"]
+}

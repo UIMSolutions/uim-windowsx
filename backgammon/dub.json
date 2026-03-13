@@ -1,0 +1,9 @@
+{
+  "name": "windows-todo-dlang",
+  "description": "A simple Windows Todo app built with Dlang and the Win32 API.",
+  "authors": ["ONS"],
+  "license": "MIT",
+  "targetType": "executable",
+  "sourcePaths": ["source"],
+  "dflags-windows-dmd": ["-L/SUBSYSTEM:WINDOWS"]
+}
