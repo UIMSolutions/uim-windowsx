@@ -1,0 +1,11 @@
+{
+  "name": "windows-todo-minigui",
+  "description": "Windows todo app using D and arsd.minigui",
+  "authors": ["ONS"],
+  "license": "MIT",
+  "targetType": "executable",
+  "dependencies": {
+    "arsd-official:minigui": "~>11.5.3"
+  },
+  "sourcePaths": ["source"]
+}

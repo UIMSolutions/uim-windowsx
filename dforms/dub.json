@@ -1,0 +1,11 @@
+{
+  "name": "windows-todo-dfl",
+  "description": "Windows todo app built with D and D Forms Library (DFL)",
+  "authors": ["ONS"],
+  "license": "MIT",
+  "targetType": "executable",
+  "dependencies": {
+    "dfl": "~>0.19.0"
+  },
+  "sourcePaths": ["source"]
+}
